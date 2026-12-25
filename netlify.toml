@@ -3,4 +3,4 @@ publish = "public"
 command = "hugo --gc --minify"
 
 [context.production.environment]
-  HUGO_VERSION = "0.165.0"
+  HUGO_VERSION = "0.173.0"
